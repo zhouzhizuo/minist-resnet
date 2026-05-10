@@ -1,0 +1,32 @@
+Final Summary:
+======================================================================
+autoattack.pth:
+  knn_l2: TP=584, FP=0, TN=252, FN=164
+  zscore_l2: TP=367, FP=0, TN=252, FN=381
+  knn_linf: TP=626, FP=0, TN=252, FN=122
+  zscore_linf: TP=748, FP=252, TN=0, FN=0
+bim.pth:
+  knn_l2: TP=443, FP=151, TN=145, FN=261
+  zscore_l2: TP=290, FP=113, TN=183, FN=414
+  knn_linf: TP=480, FP=157, TN=139, FN=224
+  zscore_linf: TP=704, FP=296, TN=0, FN=0
+clean.pth:
+  knn_l2: TP=103, FP=349, TN=501, FN=47
+  zscore_l2: TP=77, FP=182, TN=668, FN=73
+  knn_linf: TP=111, FP=321, TN=529, FN=39
+  zscore_linf: TP=150, FP=850, TN=0, FN=0
+deepfool.pth:
+  knn_l2: TP=808, FP=145, TN=0, FN=47
+  zscore_l2: TP=782, FP=145, TN=0, FN=73
+  knn_linf: TP=816, FP=145, TN=0, FN=39
+  zscore_linf: TP=855, FP=145, TN=0, FN=0
+fgsm.pth:
+  knn_l2: TP=352, FP=4, TN=118, FN=526
+  zscore_l2: TP=217, FP=0, TN=122, FN=661
+  knn_linf: TP=414, FP=12, TN=110, FN=464
+  zscore_linf: TP=878, FP=122, TN=0, FN=0
+pgd.pth:
+  knn_l2: TP=390, FP=31, TN=123, FN=456
+  zscore_l2: TP=194, FP=22, TN=132, FN=652
+  knn_linf: TP=438, FP=31, TN=123, FN=408
+  zscore_linf: TP=846, FP=154, TN=0, FN=0
